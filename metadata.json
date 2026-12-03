@@ -1,0 +1,6 @@
+{
+  "name": "CuraHealth Clinic - Patient Portal Registration",
+  "description": "Modern clinic patient registration portal with strict form validation, interactive patient ID card, and JSON payload export matching medical records data model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
